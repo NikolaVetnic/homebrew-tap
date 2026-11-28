@@ -4,7 +4,7 @@ class Lbt < Formula
   desc "Norwegian/English translator CLI backed by a local LibreTranslate container"
   homepage "https://github.com/NikolaVetnic/libretranslate-cli"
   url "https://github.com/NikolaVetnic/libretranslate-cli/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "REPLACE_WITH_SHA256_OF_THE_RELEASE_TARBALL"
+  sha256 "3f8407ba732834ccd3ff4a25e3e6100b30eee6a11f1611c5784a400a4c145a68"
   license "MIT"
   head "https://github.com/NikolaVetnic/libretranslate-cli.git", branch: "main"
 
