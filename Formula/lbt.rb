@@ -8,6 +8,9 @@ class Lbt < Formula
   license "MIT"
   head "https://github.com/NikolaVetnic/libretranslate-cli.git", branch: "main"
 
+  # Bottles are built on pull requests and published with the "brew pr-pull"
+  # workflow (see the README), so installing needs no local build or Xcode.
+
   depends_on "python@3.14"
 
   def install
