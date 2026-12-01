@@ -8,6 +8,13 @@ class Lbt < Formula
   license "MIT"
   head "https://github.com/NikolaVetnic/libretranslate-cli.git", branch: "main"
 
+  bottle do
+    root_url "https://ghcr.io/v2/nikolavetnic/tap"
+    rebuild 1
+    manifest_sha256 "49bedac8c9ad28601e960b8f9f3317d8148c34214f023abc93cb0b2e49fbc191"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe: "dbde560287877b5648fea988ac3b2ccdab737ee7a8b336338c561ce55bf05509"
+  end
+
   # Bottles are built on pull requests and published with the "brew pr-pull"
   # workflow (see the README), so installing needs no local build or Xcode.
 
