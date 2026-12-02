@@ -19,7 +19,7 @@ brew install nikolavetnic/tap/lbt
    ```
    Or by hand: `curl -sL <tarball url> | shasum -a 256`, edit `Formula/lbt.rb` on a branch and open a pull request.
    Don't push formula changes straight to `main`: only pull requests get bottles.
-3. The pull request's `brew test-bot` check builds and tests the bottle (macOS 26, Apple silicon).
+3. The pull request's `brew test-bot` check builds and tests bottles for macOS 15 Sequoia and macOS 26 Tahoe (Apple silicon).
 4. When it is green, publish instead of merging:
    ```bash
    gh workflow run publish.yml -R NikolaVetnic/homebrew-tap -f pull_request=<number>

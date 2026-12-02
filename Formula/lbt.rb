@@ -17,6 +17,7 @@ class Lbt < Formula
 
   # Bottles are built on pull requests and published with the "brew pr-pull"
   # workflow (see the README), so installing needs no local build or Xcode.
+  # Built for macOS 15 Sequoia and macOS 26 Tahoe on Apple silicon.
 
   depends_on "python@3.14"
 
