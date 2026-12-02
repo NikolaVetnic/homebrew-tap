@@ -10,9 +10,10 @@ class Lbt < Formula
 
   bottle do
     root_url "https://ghcr.io/v2/nikolavetnic/tap"
-    rebuild 1
-    manifest_sha256 "49bedac8c9ad28601e960b8f9f3317d8148c34214f023abc93cb0b2e49fbc191"
-    sha256 cellar: :any_skip_relocation, arm64_tahoe: "dbde560287877b5648fea988ac3b2ccdab737ee7a8b336338c561ce55bf05509"
+    rebuild 2
+    manifest_sha256 "fcdb4da34750203765d99218b7cb0985beafec3e801480230fd96248e8d0b5dc"
+    sha256 cellar: :any_skip_relocation, arm64_tahoe:   "7d7795d98c42bc0a4b09623754d899425d9e497a50b22577321417ad5e435977"
+    sha256 cellar: :any_skip_relocation, arm64_sequoia: "0c7088bd0981cd75a678af9758dc0c68665fd424f3a08f3bc409be9a57b045e7"
   end
 
   # Bottles are built on pull requests and published with the "brew pr-pull"
